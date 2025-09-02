@@ -1,0 +1,1 @@
+This project analyzes hospital records to extract insights such as total patients, doctor availability, medical expenses, patient stay duration, and department-wise trends. Implemented in PostgreSQL using aggregate functions, grouping, and date operations.
